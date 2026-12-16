@@ -13,6 +13,8 @@ A multi-agent chat workspace: a **Next.js** frontend and **FastAPI** backend, po
 [![Node](https://img.shields.io/badge/node-20%2B-blue.svg)](frontend/package.json)
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](LICENSE)
 
+The app is versioned on its own, separately from the `deepcrew-ai` library it uses.
+
 **Library docs:** [deepcrew-ai.aayushjoshi.dev](https://deepcrew-ai.aayushjoshi.dev) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 
 ---

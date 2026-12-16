@@ -3,6 +3,11 @@
 All notable changes to `deepcrew-chat` are documented here.
 
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+These are the application's own version numbers. They are independent of the
+[`deepcrew-ai`](https://github.com/Aayush-Joshi-01/deepcrew-ai) library's version; the library version
+the app needs is in `backend/requirements.txt` (currently `deepcrew-ai>=0.7.1`). Where the two
+numbers match, it is coincidence.
+
 Versions are `0.MAJOR.FIX`:
 
 - `0` is the release line (pre-1.0).
