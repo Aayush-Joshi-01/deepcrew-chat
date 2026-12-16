@@ -15,7 +15,7 @@ A multi-agent chat workspace: a **Next.js** frontend and **FastAPI** backend, po
 
 The app is versioned on its own, separately from the `deepcrew-ai` library it uses.
 
-**Library docs:** [deepcrew-ai.aayushjoshi.dev](https://deepcrew-ai.aayushjoshi.dev) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+**Library docs:** [deepcrew-ai.aayushjoshi.dev](https://deepcrew-ai.aayushjoshi.dev) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Accessibility](ACCESSIBILITY.md)
 
 ---
 
