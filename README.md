@@ -1,7 +1,38 @@
-# Deep Crew AI
+<p align="center">
+  <img src="frontend/app/icon.svg" width="72" height="72" alt="Deep Crew AI logo" />
+</p>
 
-A multi-agent chat workspace: **Next.js** frontend + **FastAPI** backend, powered by
-[`deepcrew-ai`](https://pypi.org/project/deepcrew-ai) and Gemini.
+<h1 align="center">Deep Crew AI</h1>
+
+A multi-agent chat workspace: a **Next.js** frontend and **FastAPI** backend, powered by
+[`deepcrew-ai`](https://github.com/Aayush-Joshi-01/deepcrew-ai) and Gemini.
+
+[![CI](https://github.com/Aayush-Joshi-01/deepcrew-chat/actions/workflows/ci.yml/badge.svg)](https://github.com/Aayush-Joshi-01/deepcrew-chat/actions/workflows/ci.yml)
+[![Version](https://img.shields.io/badge/version-0.7.1-blue.svg)](CHANGELOG.md)
+[![Python](https://img.shields.io/badge/python-3.11%2B-blue.svg)](backend/requirements.txt)
+[![Node](https://img.shields.io/badge/node-20%2B-blue.svg)](frontend/package.json)
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](LICENSE)
+
+**Library docs:** [deepcrew-ai.aayushjoshi.dev](https://deepcrew-ai.aayushjoshi.dev) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+
+---
+
+<details>
+<summary><strong>Table of contents</strong></summary>
+
+- [How it works](#how-it-works)
+- [Running code and making files (Word, Excel, PDF, PowerPoint, scraping, APIs)](#running-code-and-making-files-word-excel-pdf-powerpoint-scraping-apis)
+- [Evaluation](#evaluation)
+- [Code modes, reading code, documents, transcript and forks](#code-modes-reading-code-documents-transcript-and-forks)
+- [Artifacts](#artifacts)
+- [Other features](#other-features)
+- [Project layout](#project-layout)
+- [Run](#run)
+- [Notes](#notes)
+- [Contributing](#contributing)
+- [License](#license)
+
+</details>
 
 ## How it works
 - A **lead agent** answers you. For bigger work it hands tasks to a specialist team (Researcher, Architect,
@@ -132,5 +163,16 @@ The backend allows any `localhost` / `127.0.0.1` origin. `NEXT_PUBLIC_API_URL` (
   Graph, Crew and AI Answer components (Pro items that need an access key to install).
 - Costs are estimates from LiteLLM's price table; judge (eval) calls are not included in the totals.
 - Artifact previews need internet access (React, Babel and Tailwind load from CDNs).
-- `deepcrew-ai` is AGPL-3.0-or-later, so this app inherits those terms if you distribute or host it.
 - Don't expose the API publicly without authentication; the optional `API_KEY` check is minimal.
+
+## Contributing
+See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md). Report vulnerabilities
+privately, as described in [SECURITY.md](SECURITY.md).
+
+## License
+[GNU AGPL v3 or later](LICENSE), with an attribution term in [NOTICE](NOTICE). If you distribute
+deepcrew-chat, or let users interact over a network with a modified version, you must offer them the
+corresponding source under the same license.
+
+If you use deepcrew-chat, please tell us by [opening an issue](https://github.com/Aayush-Joshi-01/deepcrew-chat/issues).
+For a commercial license without the AGPL obligations, get in touch the same way.

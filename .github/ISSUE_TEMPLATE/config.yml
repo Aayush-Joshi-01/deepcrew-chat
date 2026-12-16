@@ -1,0 +1,15 @@
+# Steer people to the right channel before they open a blank issue.
+blank_issues_enabled: false
+
+contact_links:
+  - name: deepcrew-ai documentation
+    url: https://deepcrew-ai.aayushjoshi.dev
+    about: Guides and API reference for the agent library this app is built on.
+
+  - name: Report a security vulnerability
+    url: https://github.com/Aayush-Joshi-01/deepcrew-chat/security/advisories/new
+    about: Report privately. Please do not open a public issue for security problems.
+
+  - name: Contributing guide
+    url: https://github.com/Aayush-Joshi-01/deepcrew-chat/blob/main/CONTRIBUTING.md
+    about: Dev setup, project conventions, and what a good pull request looks like.
