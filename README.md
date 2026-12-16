@@ -65,6 +65,19 @@ Eval and Loop use a strict, adversarial judge: it extracts the request's explici
 literally (it counts words and items), scores four criteria, and caps the score when a requirement is unmet. The
 score is computed in code, not taken on trust. A typical decent answer lands at 0.6-0.8; passing needs more.
 
+## Code modes, reading code, documents, transcript and forks
+- **Auto** runs every code request without asking, including `D:\` access, package installs and outbound requests. Only
+  the safety policy's *blocked* tier still applies. A web page or file the assistant reads could try to steer it, so use
+  **Ask** when working with untrusted content.
+- **Reading code**: `list_dir`, `search_code` and `read_code` give the agents read-only access to `D:\` (also in plan
+  mode), so plans name real files and functions. Secret files and this app's folder are never read.
+- **Documents**: `backend/sandbox_lib/officekit` gives generated PowerPoint, Word and Excel files consistent themes,
+  and SVG diagrams (embedded as vectors in PowerPoint, sharp pictures in Word and Excel).
+- **Transcript**: *Normal* shows answers, files and anything needing you; *Verbose* shows every step.
+- **Agent views**: Lanes, Graph and Crew appear only when specialists actually ran.
+- **Fork**: fork from any message, or a whole chat from the sidebar. Artifacts, files and agent history come along.
+- The context meter shows the size of the latest request. The token and cost totals next to it cover every call.
+
 ## Artifacts
 Versioned documents the agent updates in place (it lists existing artifacts first, then edits or rewrites
 the same id). Kinds render live in the Canvas: **HTML**, **React**, **Next.js** component (sandboxed preview
