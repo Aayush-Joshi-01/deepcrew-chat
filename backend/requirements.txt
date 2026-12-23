@@ -1,5 +1,5 @@
 deepcrew-ai[fastapi]>=0.7.1
-uvicorn>=0.30
+uvicorn>=0.58.0
 python-dotenv>=1.0
 # Libraries the assistant's generated code can use (Word, Excel, PDF, PowerPoint, data, web)
 python-docx
